@@ -1,0 +1,147 @@
+
+<html>
+<head></head>
+<style>
+
+	html, body {
+		margin: 0px;
+		height: 100%;
+		width: 100%;
+	}
+
+	body {
+	font-family: "Helvetica Neue";
+	font-weight: lighter;
+	
+		
+	}
+
+
+    #header {
+        width:100%;
+        height: 30px;
+		font-size: 18pt;
+        background-color: #6fcdf6;
+        font: bold;
+        color: white;
+        text-align: center;
+        padding: 5px 0 5px 0;
+        position: fixed;
+        
+    }
+    
+    #content {
+	    
+	    padding: 45px 5px 100px 5px;
+	   
+    }
+    
+    #content img {
+	    width: 40px;
+	    float: left;
+	    margin-right: 10px;
+	    display: inline-block;
+    }
+
+	#content ul {
+		list-style-type: none;
+	}
+	
+	#content ul li{
+		padding-bottom: 10px;
+	}
+    
+    
+    .table {
+	    display: table;
+	    width: 100%;
+    }
+    
+    .tr {
+	    display: table-row;
+	    width: 100%;
+    }
+    
+    .td {
+	    display: table-cell;
+    }
+    
+        nav {width: 100%;
+	        bottom: 0px;
+	        position:fixed;
+        }
+        nav ul {
+            list-style: none;
+            margin:0;
+            padding:0;
+            display: table;
+            width: 100%;
+            background-color: white;
+        }
+        nav li {
+            z-index:10;
+            text-align: center;
+            display: table-cell;
+            width: 50%;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 5 10px 5;
+            height: 20px;
+            line-height: 20px;
+            display: block;
+            text-align: center;
+            background: #6fcdf6;
+            margin: 1px;
+        }
+    
+</style>
+<body>
+<div id="header">
+Welcome to Cat Vision
+</div>
+
+ 
+
+<div id="content">
+
+ Use Cat Vision to see as your cat sees - Click on the screen to go through the mode: <em>Cat Vision</em>, <em>Split-Screen</em>, and <em>Human Mode</em>. When in Cat Vision Mode you can adjust what
+ 
+ <ul>
+ <li><img src="color_on.png" /><strong>Color</strong> - Cats dont see with the exact same sense of color that we do - while they also have three cones, they are not as acute to greens as we are.</li>
+ <li><img src="brightness_on.png" /><strong>Brightness</strong> - Cats can see much better in the dark.</li>
+ <li><img src="acuity_on.png" /><strong>Acuity</strong> - Cats don't have the same acuity as humans - that means thing are a bit blurry to them that appear sharp to us - kind of like a person that needs glasses.</li>
+
+ </ul>
+    
+You can also take a photo or video of what your cat see and share it on facebook, twitter, instagram, SMS or email. There is also a fun cat keyboard to play with.    
+
+  
+  
+  </div> 
+  
+  
+  
+    <nav>
+        <ul>
+            <li><a href="petvision:close">Close</a></li>
+            <li><a href="petvision:intro">See Tutorial</a></li>
+        </ul>
+    </nav> 
+
+         <script type="text/javascript">
+            window.onload = clear();
+            
+            
+            function clear() {
+                if (navigator.userAgent == 'Dog Vision')
+                    document.body.innerHTML = document.body.innerHTML.replace(/Cat/g, 'Dog');
+
+
+            }
+        </script>
+  
+  
+</body>
+</html>

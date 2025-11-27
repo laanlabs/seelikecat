@@ -1,0 +1,112 @@
+.simple-demo #content-wrapper {
+  padding-top:0;
+}
+
+.cat {
+  height:420px; width:300px;
+  background:gray;
+  position:absolute; top:50px; left:50px;
+  margin:0;
+  background:url(../img/cat.png) no-repeat;
+}
+
+#footer {
+  background:#ffb000;
+  line-height:2em;
+  font-size:10px;
+  font-family:Charcoal,Gadget,sans-serif;
+}
+
+#subtitle {
+  font-size:50px;
+  font-family:'Luckiest Guy',Impact,Haettenschweiler,"Franklin Gothic Bold",Charcoal,Gadget,sans-serif;
+  text-shadow: 0 2px 1px #000;
+  color:#ffb000;
+  padding-left:50px;
+}
+
+#punchline {
+  position:absolute;
+  left:60px; top:170px;
+  width: 450px;
+  font-size:70px;
+  font-family:'Luckiest Guy',Impact,Haettenschweiler,"Franklin Gothic Bold",Charcoal,Gadget,sans-serif;
+  text-shadow: 0 2px 1px #000;
+  color:#ffb000;
+}
+
+#punchline-2 {
+  position:absolute;
+  left:60px; top:470px;
+  width: 450px;
+  font-size:40px;
+  font-family:'Luckiest Guy',Impact,Haettenschweiler,"Franklin Gothic Bold",Charcoal,Gadget,sans-serif;
+  text-shadow: 0 2px 1px #000;
+  color:#ffb000;
+}
+
+#badge:hover {
+  cursor:pointer;
+}
+
+div[id*='scene-'] {
+  /*height:675px;*/ height:700px; width:100%;
+  position:relative;
+}
+
+.window {
+  height:400px; width:600px;
+  background:gray;
+  position:absolute;
+  top:115px; left:500px;
+  background:url(../img/landscape.png);
+}
+
+.window.night {
+  background:url(../img/landscape-mouse-night.png);
+}
+
+.window.mouse {
+  background:url(../img/landscape-mouse.png);
+}
+
+.window.ball {
+  background:url(../img/landscape-ball.png);
+}
+
+.window > * {
+  opacity:0;
+}
+
+.subtitle {
+  font-size:50px;
+  font-family:'Luckiest Guy',Impact,Haettenschweiler,"Franklin Gothic Bold",Charcoal,Gadget,sans-serif;
+  text-shadow: 0 2px 1px #000;
+  color:#ffb000;
+  padding-left:50px;
+  line-height:80px;
+}
+
+body {
+  background:#A4C7E3;
+}
+
+#scene-intro {
+  background:red;
+}
+
+#scene-color {
+/*  background:#9BF0A0;*/
+}
+
+#scene-acuity {
+  background:#8CF0C9;
+}
+
+#scene-brightness {
+  background:#9AD6EB;
+}
+
+#scene-outro {
+  background:#A4C7E3;
+}

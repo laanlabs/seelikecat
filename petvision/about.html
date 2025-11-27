@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8"> 
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> 
+	<title>Cat Vision - What your cat sees</title>
+	
+	<link href='http://fonts.googleapis.com/css?family=Luckiest+Guy' rel='stylesheet' type='text/css'>
+	<link rel="stylesheet" href="css/normalize.css" type="text/css">
+	<link rel="stylesheet" href="css/style.css" type="text/css">	
+	<link rel="stylesheet" href="css/cat.css" type="text/css">	
+</head>
+<body class="simple-demo">
+	<div id="content-wrapper">
+		<div id="examples-1">
+			<h2 id="nada" style="height:450px; background:url(img/down-arrow.png) center 470px no-repeat">What your cat sees</h2>
+      <!--
+      <div id="scene-intro">
+        <div class="cat">&nbsp;</div>
+        <div class="window">&nbsp;</div>
+      </div>
+      -->
+      <div id="scene-color">
+        <div class="cat">&nbsp;</div>
+        <div class="window ball"><img src="img/landscape-ball-color.png" /></div>
+        <span class="subtitle" style="opacity:0">your cat sees colors differently than you</span>
+      </div>
+      <div id="scene-acuity">
+        <div class="cat">&nbsp;</div>
+        <div class="window mouse"><img src="img/landscape-mouse-blur.png" /></div>
+        <span class="subtitle">your cat has blurrier vision than you</span>
+      </div>
+      <div id="scene-brightness">
+        <div class="cat">&nbsp;</div>
+        <div class="window night"><img src="img/landscape-mouse-bright.png" /></div>
+        <span class="subtitle">your cat sees better in the dark than you</span>
+      </div>
+      <div id="scene-outro">
+        <div class="cat">&nbsp;</div>
+        <div id="punchline" style="opacity:0">Get the app</div>
+        <img id="badge" src="img/appstore-badge.png" style="position:absolute; top:300px; left:200px; opacity:0"/>
+        <div id="punchline-2" style="opacity:0">see what your cat sees</div>
+        <img id="iphone" src="img/iphone.png" style="position:absolute; left:616px; opacity:0"/>
+        <div class="window">&nbsp;</div>
+      </div>
+      <!--
+      <div id="footer">
+        &copy; 2014 - Cat Vision
+      </div>
+      -->
+		</div>
+
+	</div>
+	<script type="text/javascript" src="js/greensock/TweenMax.min.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+  	<script>window.jQuery || document.write('<script src="_/js/jquery-1.9.1.min.js"><\/script>')</script>
+  	<script src="js/jquery.superscrollorama.js"></script>
+	<script>
+  $(function(){
+    var controller = $.superscrollorama();
+    
+		// amount of scrolling over which the pin takes place (in pixels)
+		var pinDuration = 2000;
+    // function log(msg){ return function(){ console.log(msg) }};
+    
+    // intro scene
+    controller.pin($('#scene-intro'), pinDuration);
+    // color scene
+    controller.pin($('#scene-color'), pinDuration, {
+     anim: TweenMax.to($('#scene-color .window img'), .5, {css:{opacity: 1}})
+    });
+    controller.addTween($('#scene-color .subtitle'),
+      TweenMax.to($('#scene-color .subtitle'), .5, {css:{opacity: 1}}),
+      0, 200, false);
+    // acuity scene
+    controller.pin($('#scene-acuity'), pinDuration, {
+     anim: TweenMax.to($('#scene-acuity .window img'), .5, {css:{opacity: 1}})
+    });
+    // brightness scene
+    controller.pin($('#scene-brightness'), pinDuration, {
+      anim: TweenMax.to($('#scene-brightness .window img'), .5, {css:{opacity: 1}})
+    });
+    // outro scene
+    controller.addTween($('#scene-outro'),
+      (new TimelineLite())
+          .append([
+              TweenMax.to($('.cat:last'), 1, {
+                css:{opacity: 0}
+              }),
+              TweenMax.to($('.window:last'), 1, {
+                css:{width: 228, left: 668, backgroundPosition: '-168px 0px'}
+              }),
+              TweenMax.to($('#iphone'), 1,{
+                css:{opacity: 1}, 
+                delay:.25
+              }),
+              TweenMax.to($('#badge, #punchline, #punchline-2'), 1, {
+                css:{opacity: 1}, 
+                delay: .45
+              }) 
+          ]),
+          0, 0, false
+  );
+  // resize scenes to fit viewport
+  // $('#scene-color, #scene-acuity, #scene-brightness').css('height',$(window).height());
+  });
+	</script>
+  <script>
+    // (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    // (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    // m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    // })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+    // 
+    // ga('create', 'UA-40629762-3', 'laan.com');
+    // ga('send', 'pageview');
+
+  </script>
+
+</body></html>
